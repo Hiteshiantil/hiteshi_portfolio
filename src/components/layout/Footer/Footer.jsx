@@ -1,4 +1,4 @@
-import Container from "../common/Container";
+import Container from "../../common/Container";
 import styles from "./Footer.module.css";
 
 function Footer() {

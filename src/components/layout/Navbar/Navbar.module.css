@@ -1,0 +1,66 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(16px);
+  background: rgba(11, 17, 32, 0.8);
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+.navbar {
+  height: 80px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.logo span {
+  color: var(--primary);
+}
+
+.navLinks {
+  display: flex;
+  gap: 35px;
+}
+
+.navLinks a {
+  color: white;
+  transition: .3s;
+}
+
+.navLinks a:hover {
+  color: var(--primary);
+}
+
+.active {
+  color: var(--primary) !important;
+}
+
+.resumeBtn {
+  padding: 12px 22px;
+
+  background: var(--primary);
+
+  color: white;
+
+  border: none;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  transition: .3s;
+}
+
+.resumeBtn:hover {
+  transform: translateY(-3px);
+}
