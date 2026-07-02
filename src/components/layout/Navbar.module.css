@@ -1,0 +1,64 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: rgba(6, 11, 21, 0.9);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.navbar {
+  height: 80px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.7rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.logo span {
+  color: #3b82f6;
+}
+
+.navLinks {
+  display: flex;
+  gap: 35px;
+}
+
+.navLinks a {
+  color: white;
+  transition: .3s;
+}
+
+.navLinks a:hover {
+  color: #3b82f6;
+}
+
+.resumeBtn {
+  padding: 10px 20px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  background: #2563eb;
+
+  color: white;
+
+  font-weight: 600;
+
+  transition: .3s;
+}
+
+.resumeBtn:hover {
+  transform: translateY(-2px);
+}

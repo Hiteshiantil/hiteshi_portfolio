@@ -1,0 +1,14 @@
+:root {
+  --primary-color: #2563eb;
+  --secondary-color: #7c3aed;
+
+  --background-color: #060b15;
+  --surface-color: #111827;
+
+  --text-color: #ffffff;
+  --text-secondary: #94a3b8;
+
+  --font-family: "Poppins", sans-serif;
+
+  --max-width: 1280px;
+}
