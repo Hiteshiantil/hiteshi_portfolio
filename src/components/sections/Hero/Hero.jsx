@@ -1,32 +1,25 @@
 import styles from "./Hero.module.css";
+
 import Container from "../../common/Container";
+import HeroContent from "./HeroContent";
+
+import profile from "../../../assets/images/profile.jpg";
 
 function Hero() {
   return (
     <section className={styles.hero}>
       <Container>
-        <div className={styles.heroContent}>
-          <p className={styles.greeting}>Hello 👋, I'm</p>
+        <div className={styles.heroContainer}>
+          <div className={styles.left}>
+            <HeroContent />
+          </div>
 
-          <h1 className={styles.name}>Hiteshi Antil</h1>
-
-          <h2 className={styles.role}>
-            Full Stack Developer
-          </h2>
-
-          <p className={styles.description}>
-            Building responsive, scalable, and modern web applications using
-            React, Node.js, PostgreSQL, Flask, and JavaScript.
-          </p>
-
-          <div className={styles.buttons}>
-            <button className={styles.primaryBtn}>
-              View Projects
-            </button>
-
-            <button className={styles.secondaryBtn}>
-              Download Resume
-            </button>
+          <div className={styles.right}>
+            <img
+              src={profile}
+              alt="Hiteshi Antil"
+              className={styles.profileImage}
+            />
           </div>
         </div>
       </Container>
