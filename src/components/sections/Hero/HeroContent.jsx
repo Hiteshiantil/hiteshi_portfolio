@@ -1,7 +1,8 @@
+import { TypeAnimation } from "react-type-animation";
 import styles from "./Hero.module.css";
 import HeroButtons from "./HeroButtons";
 import SocialLinks from "./SocialLinks";
-import heroData from "./heroData";
+import personalData from "../../../data/personalData";
 
 function HeroContent() {
   return (
@@ -11,15 +12,21 @@ function HeroContent() {
       </p>
 
       <h1 className={styles.name}>
-        {heroData.name}
+        {personalData.name}
       </h1>
 
-      <h2 className={styles.role}>
-        {heroData.roles[0]}
-      </h2>
+      <TypeAnimation
+        sequence={[
+          ...personalData.title.flatMap((role) => [role, 2000]),
+        ]}
+        wrapper="h2"
+        speed={50}
+        repeat={Infinity}
+        className={styles.role}
+      />
 
       <p className={styles.description}>
-        {heroData.description}
+        {personalData.summary}
       </p>
 
       <HeroButtons />

@@ -1,3 +1,4 @@
+import { motion } from "framer-motion";
 import styles from "./Hero.module.css";
 
 import Container from "../../common/Container";
@@ -10,17 +11,29 @@ function Hero() {
     <section className={styles.hero}>
       <Container>
         <div className={styles.heroContainer}>
-          <div className={styles.left}>
+          {/* Left Side - Text Content */}
+          <motion.div
+            className={styles.left}
+            initial={{ opacity: 0, x: -80 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.8 }}
+          >
             <HeroContent />
-          </div>
+          </motion.div>
 
-          <div className={styles.right}>
+          {/* Right Side - Profile Image */}
+          <motion.div
+            className={styles.right}
+            initial={{ opacity: 0, x: 80 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.8, delay: 0.2 }}
+          >
             <img
               src={profile}
               alt="Hiteshi Antil"
               className={styles.profileImage}
             />
-          </div>
+          </motion.div>
         </div>
       </Container>
     </section>

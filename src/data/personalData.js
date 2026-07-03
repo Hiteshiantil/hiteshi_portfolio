@@ -1,15 +1,30 @@
 const personalData = {
   name: "Hiteshi Antil",
 
-  role: "Full Stack Developer",
+  title: [
+    "Full Stack Developer",
+    "React Developer",
+    "Python Developer",
+    "Backend Developer",
+    "Software Developer",
+  ],
 
-  email: "your-email@example.com",
+  summary:
+    "Computer Science Engineering graduate passionate about building scalable web applications, backend systems, and solving real-world problems through technology.",
+
+  email: "hiteshiantil2005@gmail.com",
+
+  phone: "+91 9467883083",
+
+  location: "Haryana, India",
 
   github: "https://github.com/Hiteshiantil",
 
-  linkedin: "https://linkedin.com/in/your-linkedin",
+  linkedin: "https://www.linkedin.com/in/hiteshi-antil",
 
   resume: "/resume.pdf",
+
+  profileImage: "/profile.jpg",
 };
 
 export default personalData;

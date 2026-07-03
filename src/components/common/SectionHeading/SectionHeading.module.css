@@ -1,0 +1,25 @@
+.heading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.subtitle {
+  color: #3b82f6;
+  font-size: 0.95rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.heading h2 {
+  font-size: 3rem;
+  color: white;
+  margin: 12px 0;
+}
+
+.line {
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #3b82f6, #60a5fa);
+  margin: auto;
+  border-radius: 10px;
+}

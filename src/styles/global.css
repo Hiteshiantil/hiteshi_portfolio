@@ -1,3 +1,7 @@
+@import "./variables.css";
+@import "./utilities.css";
+@import "./animations.css";
+
 * {
   margin: 0;
   padding: 0;
