@@ -1,0 +1,76 @@
+.skills {
+  background: #0f172a;
+  padding: 120px 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.skillsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.categoryCard {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 20px;
+  padding: 30px;
+  transition: all .35s ease;
+}
+
+.categoryCard:hover {
+  transform: translateY(-8px);
+  border-color: #3b82f6;
+  box-shadow: 0 20px 40px rgba(59,130,246,.25);
+}
+
+.categoryCard h3 {
+  color: #60a5fa;
+  font-size: 1.6rem;
+  margin-bottom: 25px;
+}
+
+.skillCard {
+  margin-bottom: 22px;
+}
+
+.skillHeader {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  color: white;
+  font-weight: 600;
+}
+
+.progress {
+  width: 100%;
+  height: 10px;
+  background: rgba(255,255,255,.08);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    #3b82f6,
+    #60a5fa
+  );
+  border-radius: 20px;
+  transition: width 1.5s ease;
+}
+
+@media (max-width:992px){
+
+.skillsGrid{
+grid-template-columns:1fr;
+}
+
+}

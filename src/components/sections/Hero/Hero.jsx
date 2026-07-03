@@ -5,10 +5,10 @@ import Container from "../../common/Container";
 import HeroContent from "./HeroContent";
 
 import profile from "../../../assets/images/profile.jpg";
-
+<section className={styles.hero} id="hero"></section>
 function Hero() {
   return (
-    <section className={styles.hero}>
+    <section className={styles.hero} id="hero">
       <Container>
         <div className={styles.heroContainer}>
           {/* Left Side - Text Content */}

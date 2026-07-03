@@ -5,7 +5,7 @@ import SectionHeading from "../../common/SectionHeading/SectionHeading";
 import InfoCard from "../../common/InfoCard/InfoCard";
 
 import { motion } from "framer-motion";
-
+<section className={styles.about} id="about"></section>
 function About() {
   return (
     <section className={styles.about} id="about">

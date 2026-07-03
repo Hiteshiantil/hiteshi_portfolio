@@ -1,10 +1,10 @@
-import { NavLink } from "react-router-dom";
 import { motion } from "framer-motion";
 
 import styles from "./Navbar.module.css";
 
 import Container from "../../common/Container";
 import navigation from "../../../data/navigation";
+import personalData from "../../../data/personalData";
 
 function Navbar() {
   return (
@@ -23,21 +23,18 @@ function Navbar() {
           <ul className={styles.navLinks}>
             {navigation.map((item) => (
               <li key={item.name}>
-                <NavLink
-                  to={item.path}
-                  className={({ isActive }) =>
-                    isActive ? styles.active : ""
-                  }
-                >
-                  {item.name}
-                </NavLink>
+                <a href={item.path}>{item.name}</a>
               </li>
             ))}
           </ul>
 
-          <button className={styles.resumeBtn}>
+          <a
+            href={personalData.resume}
+            download
+            className={styles.resumeBtn}
+          >
             Resume
-          </button>
+          </a>
         </motion.nav>
       </Container>
     </header>
