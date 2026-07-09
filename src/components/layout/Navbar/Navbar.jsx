@@ -5,6 +5,7 @@ import styles from "./Navbar.module.css";
 import Container from "../../common/Container";
 import navigation from "../../../data/navigation";
 import personalData from "../../../data/personalData";
+import { FaDownload } from "react-icons/fa";
 
 function Navbar() {
   return (
@@ -33,7 +34,8 @@ function Navbar() {
             download
             className={styles.resumeBtn}
           >
-            Resume
+            <FaDownload style={{ marginRight: "8px" }} />
+              Resume
           </a>
         </motion.nav>
       </Container>

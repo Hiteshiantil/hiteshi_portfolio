@@ -130,3 +130,23 @@ gap:8px;
 }
 
 }
+.dateSection{
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+
+.duration{
+  color:#60a5fa;
+  font-weight:600;
+}
+
+.year{
+  background:#2563eb;
+  color:white;
+  padding:6px 12px;
+  border-radius:999px;
+  font-size:.8rem;
+  font-weight:700;
+  letter-spacing:.5px;
+}

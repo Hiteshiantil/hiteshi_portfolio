@@ -1,64 +1,128 @@
+import { motion } from "framer-motion";
+import {
+  FaGraduationCap,
+  FaBriefcase,
+  FaMapMarkerAlt,
+  FaLaptopCode,
+} from "react-icons/fa";
+
 import styles from "./About.module.css";
 import aboutData from "./aboutData";
 
 import SectionHeading from "../../common/SectionHeading/SectionHeading";
-import InfoCard from "../../common/InfoCard/InfoCard";
 
-import { motion } from "framer-motion";
-<section className={styles.about} id="about"></section>
 function About() {
   return (
     <section className={styles.about} id="about">
       <div className={styles.container}>
-        <SectionHeading
-          subtitle="Know More"
-          title="About Me"
-        />
+        <SectionHeading subtitle="Know More" title="About Me" />
 
-        <motion.p
-          className={styles.intro}
-          initial={{ opacity: 0, y: 40 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7 }}
-          viewport={{ once: true }}
-        >
-          {aboutData.intro}
-        </motion.p>
+        <div className={styles.aboutWrapper}>
+          {/* LEFT */}
 
-        <div className={styles.grid}>
-          <InfoCard icon="🎓" title="Education">
-            <p>{aboutData.education.degree}</p>
-            <p>{aboutData.education.branch}</p>
-            <p>{aboutData.education.college}</p>
-            <p>{aboutData.education.cgpa}</p>
-          </InfoCard>
+          <motion.div
+            className={styles.left}
+            initial={{ opacity: 0, x: -60 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.7 }}
+            viewport={{ once: true }}
+          >
+            <h3>Passionate Software Developer</h3>
 
-          <InfoCard icon="💼" title="Career Goal">
-            <p>{aboutData.career}</p>
-          </InfoCard>
+            <p className={styles.intro}>
+              {aboutData.intro}
+            </p>
 
-          <InfoCard icon="📍" title="Location">
-            <p>{aboutData.location}</p>
-          </InfoCard>
+            <div className={styles.highlights}>
+              <div className={styles.highlight}>
+                ✔ Full Stack Development
+              </div>
 
-          <InfoCard icon="🚀" title="Interests">
-            <ul>
-              {aboutData.interests.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
-          </InfoCard>
+              <div className={styles.highlight}>
+                ✔ Data Visualization
+              </div>
+
+              <div className={styles.highlight}>
+                ✔ Data Analytics
+              </div>
+
+              <div className={styles.highlight}>
+                ✔ Problem Solving
+              </div>
+            </div>
+          </motion.div>
+
+          {/* RIGHT */}
+
+          <motion.div
+            className={styles.right}
+            initial={{ opacity: 0, x: 60 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.7 }}
+            viewport={{ once: true }}
+          >
+            <div className={styles.infoCard}>
+              <FaGraduationCap className={styles.icon} />
+
+              <div>
+                <h4>Education</h4>
+
+                <p>{aboutData.education.degree}</p>
+
+                <span>
+                  {aboutData.education.branch}
+                </span>
+
+                <span>
+                  {aboutData.education.college}
+                </span>
+
+                <span>
+                  {aboutData.education.cgpa}
+                </span>
+              </div>
+            </div>
+
+            <div className={styles.infoCard}>
+              <FaBriefcase className={styles.icon} />
+
+              <div>
+                <h4>Career Goal</h4>
+
+                <p>{aboutData.career}</p>
+              </div>
+            </div>
+
+            <div className={styles.infoCard}>
+              <FaMapMarkerAlt className={styles.icon} />
+
+              <div>
+                <h4>Location</h4>
+
+                <p>{aboutData.location}</p>
+              </div>
+            </div>
+
+            <div className={styles.infoCard}>
+              <FaLaptopCode className={styles.icon} />
+
+              <div>
+                <h4>Interests</h4>
+
+                <p>{aboutData.interests.join(" • ")}</p>
+              </div>
+            </div>
+          </motion.div>
         </div>
+
+        {/* STATS */}
 
         <div className={styles.stats}>
           {aboutData.stats.map((stat) => (
             <motion.div
               key={stat.label}
               className={styles.statCard}
-              initial={{ opacity: 0, scale: 0.8 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.4 }}
-              viewport={{ once: true }}
+              whileHover={{ y: -10 }}
             >
               <h2>{stat.number}</h2>
               <p>{stat.label}</p>

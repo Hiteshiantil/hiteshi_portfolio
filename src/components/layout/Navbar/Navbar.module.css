@@ -1,66 +1,156 @@
 .header {
   position: sticky;
   top: 0;
+  width: 100%;
   z-index: 1000;
-  backdrop-filter: blur(16px);
-  background: rgba(11, 17, 32, 0.8);
+
+  background: rgba(15, 23, 42, 0.72);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
   border-bottom: 1px solid rgba(255,255,255,.08);
+
+  transition: all .35s ease;
 }
 
 .navbar {
   height: 80px;
 
   display: flex;
-
-  justify-content: space-between;
-
   align-items: center;
+  justify-content: space-between;
 }
 
 .logo {
   font-size: 2rem;
-  font-weight: 700;
-  cursor: pointer;
-}
-
-.logo span {
-  color: var(--primary);
-}
-
-.navLinks {
-  display: flex;
-  gap: 35px;
-}
-
-.navLinks a {
+  font-weight: 800;
   color: white;
+  cursor: pointer;
+  letter-spacing: 1px;
   transition: .3s;
 }
 
-.navLinks a:hover {
-  color: var(--primary);
+.logo:hover{
+  transform: scale(1.05);
 }
 
-.active {
-  color: var(--primary) !important;
+.logo span{
+  color:#3b82f6;
 }
 
-.resumeBtn {
-  padding: 12px 22px;
+.navLinks{
+  display:flex;
+  align-items:center;
+  gap:38px;
 
-  background: var(--primary);
-
-  color: white;
-
-  border: none;
-
-  border-radius: 10px;
-
-  cursor: pointer;
-
-  transition: .3s;
+  list-style:none;
 }
 
-.resumeBtn:hover {
-  transform: translateY(-3px);
+.navLinks a{
+  position:relative;
+
+  color:#e2e8f0;
+
+  text-decoration:none;
+
+  font-weight:500;
+
+  transition:.3s;
+}
+
+.navLinks a:hover{
+  color:#60a5fa;
+}
+.navLinks a::after{
+
+  content:"";
+
+  position:absolute;
+
+  left:0;
+  bottom:-8px;
+
+  width:0;
+  height:2px;
+
+  background:#3b82f6;
+
+  transition:.3s;
+}
+
+.navLinks a:hover::after{
+
+  width:100%;
+}
+
+.active{
+
+  color:#3b82f6;
+}
+
+.active::after{
+
+  width:100%;
+}
+
+.resumeBtn{
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  padding:12px 24px;
+
+  background:linear-gradient(
+    135deg,
+    #2563eb,
+    #3b82f6
+  );
+
+  color:white;
+
+  text-decoration:none;
+
+  font-weight:600;
+
+  border-radius:12px;
+
+  transition:.35s;
+
+  box-shadow:
+  0 8px 25px rgba(37,99,235,.35);
+}
+
+.resumeBtn:hover{
+
+  transform:
+  translateY(-3px)
+  scale(1.03);
+
+  box-shadow:
+  0 15px 35px rgba(37,99,235,.45);
+}
+
+@media(max-width:900px){
+
+.navLinks{
+
+display:none;
+
+}
+
+.resumeBtn{
+
+padding:10px 18px;
+
+font-size:.9rem;
+
+}
+
+.logo{
+
+font-size:1.7rem;
+
+}
+
 }

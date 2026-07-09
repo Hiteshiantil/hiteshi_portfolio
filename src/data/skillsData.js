@@ -1,29 +1,30 @@
 const skillsData = [
   {
-    category: "Frontend",
+    category: "Web Development",
     skills: [
-      { name: "React.js", level: 90 },
-      { name: "JavaScript", level: 88 },
-      { name: "HTML", level: 95 },
-      { name: "CSS", level: 92 },
+      { name: "HTML & CSS & JS", level: 95 },
+      { name: "Python", level: 90 },
+      { name: "React.js", level: 75 },
+      { name: "Flask", level: 85 },
+      { name: "FastAPI", level: 80 },
     ],
   },
 
   {
-    category: "Backend",
+    category: "Analytics",
     skills: [
-      { name: "Node.js", level: 85 },
-      { name: "Python", level: 90 },
-      { name: "Flask", level: 85 },
-      { name: "FastAPI", level: 75 },
+      { name: "MS Excel", level: 90 },
+      { name: "Data Analysis", level: 85 },
+      { name: "Data Visualization", level: 75 },
+      { name: "SQL", level: 80 },
+      { name: "Power BI", level: 75 },
     ],
   },
-
   {
     category: "Database",
     skills: [
-      { name: "PostgreSQL", level: 85 },
-      { name: "SQL", level: 85 },
+      { name: "PostgreSQL", level: 90 },
+      { name: "MySQL", level: 85 },
     ],
   },
 
@@ -33,9 +34,8 @@ const skillsData = [
       { name: "Git", level: 90 },
       { name: "GitHub", level: 90 },
       { name: "VS Code", level: 95 },
-      { name: "Postman", level: 85 },
-      { name: "MS Excel", level: 90 },
-      { name: "PowerPoint", level: 85 },
+      { name: "Postman", level: 70 },
+      { name: "PowerPoint", level: 90 },
     ],
   },
 ];

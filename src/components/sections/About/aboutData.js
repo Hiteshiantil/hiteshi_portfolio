@@ -1,6 +1,6 @@
 const aboutData = {
-  intro:
-    "I'm Hiteshi Antil, a Computer Science Engineering student passionate about Full Stack Development, Backend Engineering and solving real-world problems. I enjoy designing scalable applications, learning modern technologies, and continuously improving my development skills.",
+intro:
+  "I'm Hiteshi Antil, a Computer Science Engineering graduate passionate about building scalable web applications and solving real-world problems. With internship experience at CSIR-NPL and the India Meteorological Department (IMD), I enjoy working on modern web technologies, databases, and data-driven solutions while continuously learning and improving my technical skills.",
 
   education: {
     degree: "Bachelor of Technology",
@@ -15,31 +15,31 @@ const aboutData = {
   location: "Haryana, India",
 
   interests: [
-    "Full Stack Development",
-    "Backend Development",
-    "Data Analytics",
-    "Problem Solving",
-    "UI/UX",
-  ],
+  "Full Stack Development",
+  "Data Analytics",
+  "Data Visualization",
+  "Problem Solving",
+  "UI/UX",
+],
 
   stats: [
-    {
-      number: "7.3",
-      label: "CGPA",
-    },
-    {
-      number: "4+",
-      label: "Projects",
-    },
-    {
-      number: "1",
-      label: "Internship",
-    },
-    {
-      number: "10+",
-      label: "Technologies",
-    },
-  ],
+  {
+    number: "7.3",
+    label: "CGPA",
+  },
+  {
+    number: "4+",
+    label: "Projects",
+  },
+  {
+    number: "3",
+    label: "Internships",
+  },
+  {
+    number: "15+",
+    label: "Technologies",
+  },
+],
 };
 
 export default aboutData;

@@ -2,21 +2,23 @@ const experienceData = [
   {
     id: 1,
     company: "India Meteorological Department (IMD)",
-    role: "Software Development Intern",
+    role: "Web Development Intern",
     duration: "Jan 2026 – May 2026",
     location: "New Delhi, India",
+
     technologies: [
       "React",
-      "Node.js",
-      "JavaScript",
+      "FastAPI",
       "PostgreSQL",
+      "REST API",
       "Git",
     ],
+
     achievements: [
-      "Developed the MMDRPS Data Supply Portal.",
-      "Built responsive frontend interfaces.",
-      "Integrated backend APIs and PostgreSQL database.",
-      "Implemented request tracking and workflow automation.",
+      "Developed the MMDRPS Data Supply Portal for satellite data request management.",
+      "Built responsive React-based user interfaces for an improved user experience.",
+      "Integrated REST APIs and MongoDB for efficient data handling.",
+      "Implemented request workflow management and user authentication.",
     ],
   },
 
@@ -24,38 +26,43 @@ const experienceData = [
     id: 2,
     company: "CSIR – National Physical Laboratory",
     role: "Software Development Intern",
-    duration: "May 2025 – July 2025",
+    duration: "May 2025 – Jul 2025",
     location: "New Delhi, India",
+
     technologies: [
       "Python",
-      "React",
-      "PostgreSQL",
       "Flask",
+      "PostgreSQL",
+      "JavaScript",
       "Git",
     ],
+
     achievements: [
-      "Digitalized the CTBR Form workflow.",
-      "Integrated PostgreSQL database.",
-      "Developed dynamic multi-page forms.",
-      "Generated automated PDF reports.",
+      "Developed a digital calibration management system for laboratory workflows.",
+      "Designed dynamic multi-page forms using Front end technologies.",
+      "Integrated PostgreSQL for secure data storage.",
+      "Automated PDF report generation to streamline documentation.",
     ],
   },
 
   {
     id: 3,
     company: "Delhi Technological University",
-    role: "Research Intern",
-    duration: "June 2024 – July 2024",
+    role: "Web Development Intern",
+    duration: "Jun 2024 – Jul 2024",
     location: "Delhi, India",
+
     technologies: [
       "HTML",
       "CSS",
       "JavaScript",
+      "Responsive Design",
     ],
+
     achievements: [
-      "Worked on frontend web development.",
-      "Built responsive user interfaces.",
-      "Strengthened JavaScript fundamentals.",
+      "Designed and developed responsive web pages.",
+      "Built an interactive News Application using JavaScript.",
+      "Improved frontend development and UI design skills.",
     ],
   },
 ];

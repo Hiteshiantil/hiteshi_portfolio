@@ -1,13 +1,10 @@
 import styles from "./SectionHeading.module.css";
 
-function SectionHeading({ title, subtitle }) {
+function SectionHeading({ subtitle, title }) {
   return (
     <div className={styles.heading}>
-      <span className={styles.subtitle}>{subtitle}</span>
-
-      <h2>{title}</h2>
-
-      <div className={styles.line}></div>
+      <p className={styles.subtitle}>{subtitle}</p>
+      <h2 className={styles.title}>{title}</h2>
     </div>
   );
 }

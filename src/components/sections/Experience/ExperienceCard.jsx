@@ -5,12 +5,20 @@ function ExperienceCard({ experience }) {
     <div className={styles.card}>
       <div className={styles.header}>
         <h3>{experience.role}</h3>
-        <span>{experience.duration}</span>
+        <div className={styles.dateSection}>
+          <span className={styles.duration}>
+            {experience.duration}
+          </span>
+
+  <span className={styles.year}>
+    {experience.duration.slice(-4)}
+  </span>
+</div>
       </div>
 
       <h4>{experience.company}</h4>
 
-      <p>{experience.location}</p>
+      <p>📍 {experience.location} </p>
 
       <div className={styles.techStack}>
         {experience.technologies.map((tech) => (

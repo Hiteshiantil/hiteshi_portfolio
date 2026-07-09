@@ -20,6 +20,10 @@ const navigation = [
     path: "#projects",
   },
   {
+  name: "Certifications",
+  path: "#certifications",
+  },
+  {
     name: "Contact",
     path: "#contact",
   },

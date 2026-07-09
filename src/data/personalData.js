@@ -22,7 +22,7 @@ const personalData = {
 
   linkedin: "https://www.linkedin.com/in/hiteshi-antil",
 
-  resume: "/resume.pdf",
+  resume: "/resume-1.pdf",
 
   profileImage: "/profile.jpg",
 };

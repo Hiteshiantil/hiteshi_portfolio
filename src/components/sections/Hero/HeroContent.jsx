@@ -7,13 +7,24 @@ import personalData from "../../../data/personalData";
 function HeroContent() {
   return (
     <>
-      <p className={styles.greeting}>
-        Hello, I'm
-      </p>
+      <div className={styles.topInfo}>
+  <p className={styles.greeting}>
+    Hello, I'm
+  </p>
 
-      <h1 className={styles.name}>
-        {personalData.name}
-      </h1>
+  <span className={styles.status}>
+    🟢 Available for Full-Time Opportunities
+  </span>
+</div>
+
+<h1 className={styles.name}>
+  Hiteshi Antil
+</h1>
+
+<p className={styles.location}>
+  📍 Sonipat, Haryana, India
+</p>
+
 
       <TypeAnimation
         sequence={[
