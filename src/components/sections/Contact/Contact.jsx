@@ -1,3 +1,4 @@
+import { useState } from "react";
 import {
   FaEnvelope,
   FaGithub,
@@ -9,15 +10,51 @@ import styles from "./Contact.module.css";
 import contactData from "./ContactData";
 
 function Contact() {
+  const [result, setResult] = useState("");
+  const [loading, setLoading] = useState(false);
+
+  const onSubmit = async (event) => {
+    event.preventDefault();
+
+    setLoading(true);
+    setResult("");
+
+    const formData = new FormData(event.target);
+
+    formData.append(
+      "access_key",
+      "5967218d-8806-40bf-99f7-2e14970cca7f"
+    );
+
+    formData.append("from_name", "Hiteshi Portfolio");
+
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: formData,
+      });
+
+      const data = await response.json();
+
+      if (data.success) {
+        setResult("✅ Message sent successfully!");
+        event.target.reset();
+      } else {
+        setResult("❌ Failed to send message. Please try again.");
+      }
+    } catch (error) {
+      setResult("❌ Something went wrong. Please try again.");
+    }
+
+    setLoading(false);
+  };
+
   return (
     <section className={styles.contact} id="contact">
       <div className={styles.container}>
-
         <p className={styles.subtitle}>GET IN TOUCH</p>
 
-        <h2 className={styles.title}>
-          Let's Work Together
-        </h2>
+        <h2 className={styles.title}>Let's Work Together</h2>
 
         <p className={styles.description}>
           I'm currently looking for Full Stack Developer, Backend Developer and
@@ -27,7 +64,6 @@ function Contact() {
 
         {/* Contact Cards */}
         <div className={styles.contactGrid}>
-
           <a
             href={`mailto:${contactData.email}`}
             className={styles.card}
@@ -64,27 +100,13 @@ function Contact() {
             <h3>Location</h3>
             <p>{contactData.location}</p>
           </div>
-
         </div>
 
         {/* Contact Form */}
         <form
           className={styles.contactForm}
-          action="https://formsubmit.co/hiteshiantil2005@gmail.com"
-          method="POST"
+          onSubmit={onSubmit}
         >
-          <input
-            type="hidden"
-            name="_subject"
-            value="New Portfolio Contact"
-          />
-
-          <input
-            type="hidden"
-            name="_captcha"
-            value="false"
-          />
-
           <input
             type="text"
             name="name"
@@ -116,12 +138,23 @@ function Contact() {
           <button
             type="submit"
             className={styles.sendButton}
+            disabled={loading}
           >
-            Send Message
+            {loading ? "Sending..." : "Send Message"}
           </button>
 
+          {result && (
+            <p
+              style={{
+                marginTop: "1rem",
+                textAlign: "center",
+                fontWeight: "600",
+              }}
+            >
+              {result}
+            </p>
+          )}
         </form>
-
       </div>
     </section>
   );
